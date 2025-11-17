@@ -8,9 +8,9 @@
     "enabled": true
   },
   "jira": {
-    "server_url": "https://dharmatechllc.atlassian.net/",
-    "username": "mwireman@dharmatechllc.com",
-    "api_token": "ATATT3xFfGF0T3Utx_Lpmb9cCjkO0Rrl_vwCixGhOe8RdcBXMbdbHRNioaOMSl6xhAyIGcmuIYuQ2ARabqyTu5fS4gL9BeHj3I29y40GULMbSYI0gw1rZ32wB2D7nrAVkjYboPLqlU9McJ_lAVMN-qPeDl-cbnUvjx4HNFI-87pUPG2gKLGVLto=C417C433",
+    "server_url": "",
+    "username": "",
+    "api_token": "",
     "project_key": "TAIS",
     "issue_type": "Task",
     "enabled": true,
