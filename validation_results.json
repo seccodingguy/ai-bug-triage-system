@@ -1,0 +1,52 @@
+{
+  "python_deps": {
+    "mcp": {
+      "status": true,
+      "message": "\u2705 mcp (version unknown)"
+    },
+    "ollama": {
+      "status": true,
+      "message": "\u2705 ollama (version unknown)"
+    },
+    "chromadb": {
+      "status": true,
+      "message": "\u2705 chromadb v1.3.4"
+    },
+    "redis": {
+      "status": true,
+      "message": "\u2705 redis v7.0.1"
+    },
+    "anyio": {
+      "status": true,
+      "message": "\u2705 anyio (version unknown)"
+    },
+    "pydantic": {
+      "status": true,
+      "message": "\u2705 pydantic v2.12.4"
+    },
+    "httpx": {
+      "status": true,
+      "message": "\u2705 httpx v0.28.1"
+    }
+  },
+  "services": {
+    "redis": {
+      "status": true,
+      "message": "\u2705 Redis: Connected and functional"
+    },
+    "ollama": {
+      "status": true,
+      "message": "\u2705 Ollama: Service running with models available"
+    },
+    "chromadb": {
+      "status": true,
+      "message": "\u2705 ChromaDB: Functional"
+    },
+    "mcp": {
+      "status": false,
+      "message": "\u274c MCP Components: No module named 'mcp_servers'"
+    }
+  },
+  "system": {},
+  "overall_status": "partial"
+}

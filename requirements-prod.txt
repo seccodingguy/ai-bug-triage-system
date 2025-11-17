@@ -1,0 +1,27 @@
+# Production Dependencies for Bug Triage System
+# Install with: pip install -r requirements-prod.txt
+
+# Core dependencies
+ollama>=0.1.5
+chromadb>=0.4.22
+redis>=4.5.5
+python-dotenv>=1.0.0
+sqlalchemy>=2.0.23
+psutil>=5.9.6
+numpy>=1.24.3
+
+# MCP dependencies
+mcp==1.21.1
+pydantic>=2.0.0
+anyio>=4.0.0
+httpx>=0.25.0
+
+# Web UI dependencies
+streamlit>=1.28.0
+plotly>=5.17.0
+pandas>=2.0.0
+streamlit-chat>=0.1.1
+streamlit-elements>=0.1.0
+
+# Log monitoring dependencies
+watchdog>=3.0.0

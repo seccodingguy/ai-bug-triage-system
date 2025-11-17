@@ -1,0 +1,44 @@
+{
+  "timestamp": "2025-11-17T10:42:52.813499",
+  "validation_duration": "4.32s",
+  "project_root": "/home/mwireman/playground/bug_triage",
+  "python_version": "3.12.3 (main, Aug 14 2025, 17:47:21) [GCC 13.3.0]",
+  "platform": "Linux-6.11.0-1016-nvidia-aarch64-with-glibc2.39",
+  "results": {
+    "system": {
+      "python_version": "3.12",
+      "memory_mb": "110242",
+      "disk_mb": "770737",
+      "status": "PASSED"
+    },
+    "structure": {
+      "status": "FAILED",
+      "error": "Missing files: main.py"
+    },
+    "venv": {
+      "path": "/home/mwireman/playground/bug_triage/venv",
+      "python_executable": "/home/mwireman/playground/bug_triage/venv/bin/python",
+      "active": true,
+      "status": "PASSED"
+    },
+    "dependencies": {
+      "status": "FAILED",
+      "error": "Dependency validation failed: 2025-11-17 10:42:48,953 - INFO - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.\n\u001b[0;93m2025-11-17 10:42:49.060721181 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: \"/sys/class/drm/card0/device/vendor\"\u001b[m\n"
+    },
+    "mcp": {
+      "status": "FAILED",
+      "error": "MCP validation failed: 2025-11-17 10:42:49,798 - mcp-validation - INFO - \ud83d\ude80 Starting MCP server process...\n2025-11-17 10:42:52,803 - mcp-validation - INFO - \u2705 Server started with PID: 1337187\n2025-11-17 10:42:52,803 - mcp-validation - INFO - \ud83d\udd27 Testing MCP initialization...\n2025-11-17 10:42:52,803 - mcp-validation - INFO - \ud83d\udce4 Sending: initialize\n2025-11-17 10:42:52,804 - mcp-validation - ERROR - \u274c Request failed: Connection lost\n2025-11-17 10:42:52,804 - mcp-validation - ERROR - \u274c Initialize failed: Connection lost\n2025-11-17 10:42:52,804 - mcp-validation - INFO - \ud83d\uded1 Stopping server...\nTraceback (most recent call last):\n  File \"/home/mwireman/playground/bug_triage/validation/validate_mcp.py\", line 298, in <module>\n    result = asyncio.run(main())\n             ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/asyncio/runners.py\", line 194, in run\n    return runner.run(main)\n           ^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/asyncio/runners.py\", line 118, in run\n    return self._loop.run_until_complete(task)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/asyncio/base_events.py\", line 687, in run_until_complete\n    return future.result()\n           ^^^^^^^^^^^^^^^\n  File \"/home/mwireman/playground/bug_triage/validation/validate_mcp.py\", line 285, in main\n    success = await run_validation()\n              ^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/mwireman/playground/bug_triage/validation/validate_mcp.py\", line 281, in run_validation\n    await validator.stop_server()\n  File \"/home/mwireman/playground/bug_triage/validation/validate_mcp.py\", line 218, in stop_server\n    self.server_process.terminate()\n  File \"/usr/lib/python3.12/asyncio/subprocess.py\", line 143, in terminate\n    self._transport.terminate()\n  File \"/usr/lib/python3.12/asyncio/base_subprocess.py\", line 149, in terminate\n    self._check_proc()\n  File \"/usr/lib/python3.12/asyncio/base_subprocess.py\", line 142, in _check_proc\n    raise ProcessLookupError()\nProcessLookupError\n"
+    },
+    "agents": {
+      "total_agents": 4,
+      "agent_results": {
+        "preprocessor": "PASSED",
+        "feature_extractor": "PASSED",
+        "severity_predictor": "PASSED",
+        "engineer_matcher": "PASSED"
+      },
+      "status": "PASSED"
+    }
+  },
+  "overall_status": "FAILED"
+}

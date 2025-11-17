@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local dev notes
+code_fix_summaries/
+orphaned/
+
+# Virtual environment
+venv/
+ENV/
+.venv/
+*.env
+*.swp
+
+# Secrets and sensitive configuration
+.env
+.env.*
+!.env.example
+system_config.json
+config.json
+*_secrets.json
+*.pem
+*.key
+credentials.json
+
+# Databases
+*.db
+db/chroma/
+
+# Logs
+logs/
+*.log
+
+# Python test cache
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,78 @@
+{
+  "ollama": {
+    "host": "localhost",
+    "port": 11434,
+    "model": "llama3.2:1b",
+    "timeout": 30,
+    "api_key": null,
+    "enabled": true
+  },
+  "jira": {
+    "server_url": "https://dharmatechllc.atlassian.net/",
+    "username": "mwireman@dharmatechllc.com",
+    "api_token": "ATATT3xFfGF0T3Utx_Lpmb9cCjkO0Rrl_vwCixGhOe8RdcBXMbdbHRNioaOMSl6xhAyIGcmuIYuQ2ARabqyTu5fS4gL9BeHj3I29y40GULMbSYI0gw1rZ32wB2D7nrAVkjYboPLqlU9McJ_lAVMN-qPeDl-cbnUvjx4HNFI-87pUPG2gKLGVLto=C417C433",
+    "project_key": "TAIS",
+    "issue_type": "Task",
+    "enabled": true,
+    "auto_create_tickets": true,
+    "priority_mapping": {
+      "critical": "Highest",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low"
+    }
+  },
+  "mcp": {
+    "server_executable": "mcp_server.py",
+    "timeout": 30,
+    "max_retries": 3,
+    "enabled": true,
+    "fallback_to_direct": false
+  },
+  "redis": {
+    "host": "localhost",
+    "port": 6379,
+    "db": 0,
+    "password": null,
+    "enabled": true
+  },
+  "log_monitor": {
+    "enabled": true,
+    "log_directories": [
+      "logs/",
+      "./",
+      "web_ui/logs/"
+    ],
+    "log_patterns": [
+      "*.log",
+      "*.txt",
+      "error.log*",
+      "application.log*"
+    ],
+    "error_patterns": [
+      "ERROR.*",
+      "CRITICAL.*",
+      "Exception.*",
+      "Traceback.*",
+      "FATAL.*",
+      "SEVERE.*"
+    ],
+    "monitoring_interval": 5,
+    "deduplication_window": 300,
+    "max_error_context_lines": 10,
+    "database_file": "draft_issues.db",
+    "enable_root_cause_analysis": true,
+    "enable_known_issue_detection": true,
+    "auto_priority_assignment": true,
+    "alert_threshold": "ERROR"
+  },
+  "ui_settings": {
+    "theme": "light",
+    "page_size": 20,
+    "auto_refresh": false,
+    "refresh_interval": 30,
+    "show_debug_info": false,
+    "chat_history_limit": 100
+  },
+  "last_updated": "2025-11-17T09:36:57.284152"
+}
